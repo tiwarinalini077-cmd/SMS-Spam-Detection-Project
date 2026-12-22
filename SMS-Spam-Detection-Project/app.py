@@ -7,7 +7,7 @@ def load_artifacts():
     vectorizer = joblib.load("tfidf_vectorizer.pkl")
     return model, vectorizer
 
-st.set_page_config(page_title="SMS Spam Detector", page_icon="📩")
+st.set_page_config(page_title=" AI SMS Spam Detector", page_icon="📩")
 st.title("📩 AI-Based SMS Spam Detection")
 st.write("Enter a text message below to check whether it is spam or not.")
 
